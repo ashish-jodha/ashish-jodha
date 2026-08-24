@@ -2,9 +2,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&pause=900&color=00A6FF&center=true&vCenter=true&width=800&lines=Ashish+Jodha;C%2B%2B+%7C+DSA+%7C+Full+Stack+Development;Building+Strong+Fundamentals+Every+Day" alt="Typing Animation">
 </p>
 
----
-
-<h2 align="center">✨ Welcome to My GitHub Profile ✨</h2>
 <p align="center">
   <em>Clean code. Strong logic. Consistent learning.</em>
 </p>
@@ -13,16 +10,17 @@
 
 ## 🚀 About Me
 
-I'm **Ashish Jodha**, a Computer Science student focused on **Full Stack Development**, **C++**, and **Data Structures & Algorithms**.
+I'm **Ashish Jodha**, a Computer Science student focused on **C++**, **Data Structures & Algorithms**, and **Full Stack Development**.
 
 I enjoy building practical web applications while continuously improving my problem-solving and development skills.
 
 * 🎓 B.Tech CSE Student at JECRC Foundation (2028)
 * 📘 Completed **Sigma 7.0 DSA** and **Delta Full Stack Web Development** by Apna College
+* 🧩 Completed **NeetCode 250**
 * 🔍 Solved **700+ LeetCode** problems
 * 🔥 Maintaining a **300+ day LeetCode streak**
-* 🌱 Building projects with modern web technologies
-* 🎯 Focused on strong fundamentals and real-world development
+* 🌱 Building full-stack and frontend web applications
+* 🎯 Focused on strong fundamentals and practical development
 
 ---
 
@@ -35,29 +33,35 @@ I enjoy building practical web applications while continuously improving my prob
 ### 💻 Languages
 
 * C++
-* JavaScript (ES6+)
+* JavaScript
 * HTML5
 * CSS3
 
 ### ⚛️ Frontend
 
-* React.js
+* React
 * Tailwind CSS
+* React Router DOM
+* Context API
 
-### 🛠 Backend
+### 🛠️ Backend
 
 * Node.js
 * Express.js
 * REST APIs
+* Passport.js
+* Joi
+* Session Management
 
-### 🗄 Database & Tools
+### 🗄️ Database & Tools
 
+* MongoDB
 * MongoDB Atlas
 * Mongoose
-* Passport.js
 * Cloudinary
-* Joi
-* Git & GitHub
+* Git
+* GitHub
+* VS Code
 
 ### 🧩 Core Concepts
 
@@ -67,6 +71,7 @@ I enjoy building practical web applications while continuously improving my prob
 * Authentication & Authorization
 * Session Management
 * API Integration
+* CRUD Operations
 
 ---
 
@@ -74,37 +79,81 @@ I enjoy building practical web applications while continuously improving my prob
 
 ### 🏡 Wanderlust
 
-A full-stack property listing platform built using Node.js, Express.js, MongoDB Atlas, Passport.js, Cloudinary, and EJS.
+A full-stack web application for creating, managing, and discovering property listings.
 
-### 🌤 React Weather App
+Built with Node.js, Express, MongoDB, EJS, Tailwind CSS, Passport.js, and Cloudinary, with authentication, image uploads, reviews, persistent sessions, and automated content cleanup.
 
-A weather application built with React and Tailwind CSS v4 featuring real-time forecasts, geocoding search, and responsive UI.
+### 🚀 SquadUp
 
-### 🎟 React Lucky Lottery
+A full-stack developer collaboration platform built with React, Node.js, Express, and MongoDB.
 
-An interactive lottery ticket generator with dynamic winning logic and a glassmorphism-inspired interface.
+Users can create, discover, join, and manage developer squads based on their technology interests, with authentication, authorization, squad capacity management, and server-side validation.
 
-### 😂 Joke Producer App
+### 💼 HireWire
 
-A React-based joke application that fetches and displays safe, random jokes using JokeAPI.
+A full-stack job application tracking system built with React, Node.js, Express, and MongoDB.
+
+Includes authentication, protected routes, application management, persistent sessions, RESTful APIs, and server-side validation.
+
+### 💻 CodeStash
+
+A full-stack code snippet manager built with React, Node.js, Express, and MongoDB.
+
+Users can create, view, edit, and manage code snippets with authentication, user-specific access, protected routes, and syntax-highlighted code display.
+
+### 📚 ShelfSpace
+
+A full-stack library management application built with React, Node.js, Express, and MongoDB.
+
+Users can manage their book collection, track reading status, view individual book details, and rate completed books.
+
+### 🎬 CineFinder
+
+A movie discovery application built with React, Vite, and Tailwind CSS.
+
+Features movie search, dynamic routing, browser geolocation, reverse geocoding, date-based showtime filtering, and location-based theater information.
+
+### 🌤️ React Weather App
+
+A weather application built with React and Tailwind CSS featuring real-time weather information, geocoding search, daily temperature details, and responsive UI.
+
+### 😂 The Comedy Club
+
+A React application that fetches random jokes using JokeAPI.
+
+Supports different joke formats, safe-for-work filtering, responsive design, and a dark-mode interface.
+
+### 🎟️ React Lucky Lottery
+
+An interactive lottery ticket generator built with React and Tailwind CSS.
+
+Features random number generation, dynamic winning conditions, reusable components, and responsive UI.
 
 ### 🎮 Simon Says Game
 
-A browser-based memory game built using HTML, CSS, and JavaScript.
+A browser-based memory game built with HTML, CSS, and JavaScript.
 
 ### 🎵 Spotify Clone
 
-A Spotify-inspired music player interface built using HTML and CSS.
+A Spotify-inspired music interface built with HTML and CSS while practicing frontend layout and styling fundamentals.
 
 ---
 
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ashish-jodha-2065a5327/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:ashishjodha.tech@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://leetcode.com/u/byPtoLHKTS/"><img src="https://img.shields.io/badge/LeetCode-F89F1B?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
-  <a href="https://github.com/ashish-jodha"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/ashish-jodha-2065a5327/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:ashishjodha.tech@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/byPtoLHKTS/">
+    <img src="https://img.shields.io/badge/LeetCode-F89F1B?style=for-the-badge&logo=leetcode&logoColor=white"/>
+  </a>
+  <a href="https://github.com/ashish-jodha">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
 ---
